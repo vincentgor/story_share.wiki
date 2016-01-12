@@ -4,6 +4,7 @@ Welcome to the story_share wiki!
     git clone https://github.com/vincentgor/story_share.git
     cd story_share
     npm install
+    bower install
     node .
 
 #注意事项
